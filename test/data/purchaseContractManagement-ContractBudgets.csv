@@ -1,0 +1,6 @@
+ID;budgetPeriod;targetAmount;Currency_code;spentAmount;budgetStatus;contract_ID;createdAt;createdBy;modifiedAt;modifiedBy
+04341ac6-9bb6-4e4c-ad07-41b1dee77e3a;2024-Q1;250000;USD;187500;On Track;c0cd0f7e-5c21-44fd-9af5-2620d6c60ace;2024-01-15T10:15:00Z;admin;2024-03-15T14:30:00Z;procurement
+a3d51aaf-48a0-4587-8584-f8ef525c3c95;2024-Q1;45000;USD;32100;Under Budget;a8582407-a971-4813-ae06-50c7024fb296;2024-02-01T09:45:00Z;admin;2024-03-20T16:20:00Z;procurement
+e7259dec-8cdc-4668-bde8-36ca3c8b3934;2024-Q1;180000;EUR;165000;Near Limit;525e2243-2703-4ded-b5f9-f176980a3a9e;2024-03-01T13:30:00Z;admin;2024-03-25T10:45:00Z;procurement
+de841a30-972b-48d1-a2c9-e3b9b38f5e7d;2024-Q1;75000;USD;75000;Completed;4e9bef1b-979c-428f-b7c8-cd1a093d4c8a;2024-01-15T17:00:00Z;admin;2024-02-28T15:30:00Z;procurement
+89e9332c-fd5c-4bc3-ad47-dd38d6a17250;2024-Q2;320000;USD;95000;Starting;af34f0e0-a45b-4883-acd9-0d6eabcd691e;2024-04-01T11:45:00Z;admin;2024-04-15T09:15:00Z;procurement

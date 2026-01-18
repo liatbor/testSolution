@@ -1,0 +1,6 @@
+ID;supplierCode;name;contactPerson;email;phone;address;city;country;status;createdAt;createdBy;modifiedAt;modifiedBy
+dd6dc912-6db0-403f-89af-5e20292c4098;SUP001;TechCorp Solutions;John Mitchell;john.mitchell@techcorp.com;+1-555-0123;1200 Technology Drive;San Francisco;USA;Active;2024-01-15T09:00:00Z;admin;2024-01-15T09:00:00Z;admin
+04408e5e-6c57-4880-905a-25df99b00b25;SUP002;Global Office Supplies;Sarah Johnson;sarah.j@globaloffice.com;+1-555-0456;450 Commerce Street;Chicago;USA;Active;2024-01-20T10:30:00Z;admin;2024-01-20T10:30:00Z;admin
+e3ee3dff-d1a7-4ccc-8d9f-834cf8cb3e61;SUP003;European Manufacturing Ltd;Hans Mueller;h.mueller@euroman.de;+49-30-123456;Industriestraße 25;Berlin;Germany;Active;2024-02-01T14:15:00Z;admin;2024-02-01T14:15:00Z;admin
+c59e74e4-799b-4812-8d32-ea839b441b7a;SUP004;Pacific Logistics;Maria Rodriguez;m.rodriguez@paclog.com;+1-555-0789;800 Harbor Boulevard;Los Angeles;USA;Inactive;2024-02-10T11:45:00Z;admin;2024-02-10T11:45:00Z;admin
+a88dd5ab-22f0-4e6e-ad70-acac6e6fb97b;SUP005;Nordic Construction Materials;Erik Andersen;erik@nordicbuild.no;+47-22-345678;Byggevei 15;Oslo;Norway;Active;2024-02-15T08:20:00Z;admin;2024-02-15T08:20:00Z;admin
